@@ -1,0 +1,9 @@
+{
+  "source": "The total follows the lines. Our journey began.",
+  "keep": [
+    "The total follows the lines"
+  ],
+  "cut": [
+    "Our journey began"
+  ]
+}
